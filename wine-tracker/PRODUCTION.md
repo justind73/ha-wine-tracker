@@ -44,6 +44,14 @@ retry receipts; the complete database snapshot preserves them.
 Open Wine Tracker using **Settings → Apps → Wine Tracker → Open Web UI**, or
 enable its sidebar entry. No direct LAN port is needed.
 
+The app manifest sets `panel_admin: false`, so the sidebar entry is available to
+all authenticated Home Assistant users, including non-administrators. Ingress
+users receive the existing full Wine Tracker interface (including wine and stock
+editing); this is not a read-only role or an individual-user allowlist. It does
+not change anyone's Home Assistant account role. The app remains outside the
+Lovelace Dashboards list. Link to its registered sidebar route, and verify access
+with a non-administrator session after updating the app.
+
 ## Authentication and the network boundary
 
 - `ports: {}` means there is no LAN mapping for port 5050.
