@@ -1,6 +1,6 @@
 name: "Wine Tracker"
 description: "Track and manage your wine cellar"
-version: "1.11.0-api.6"
+version: "1.11.0-api.7"
 slug: "wine_tracker"
 url: "https://github.com/justind73/ha-wine-tracker"
 init: false
@@ -21,6 +21,7 @@ ingress: true
 ingress_port: 5050
 panel_icon: mdi:bottle-wine
 panel_title: "Wine Tracker"
+panel_admin: false
 options:
   wine_api_token: ""
   currency: "CHF"

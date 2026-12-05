@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.11.0-api.7
+
+- Allow authenticated non-administrator Home Assistant users to open Wine Tracker
+  from the sidebar with the existing full wine-management interface. Home Assistant
+  account roles are unchanged; ingress authentication and the separate machine API
+  key requirement remain in place.
+
 ## 1.11.0-api.6
 
 - Show complete bottle photographs in overview thumbnails using centred,
