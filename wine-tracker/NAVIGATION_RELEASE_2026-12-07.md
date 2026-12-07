@@ -47,8 +47,11 @@ Synthetic fixture HTML/data and screenshots are outside Git under
 `smart-home-evidence-2026-12-07/wine-navigation`. External font requests were blocked
 in the fixture; this verifies layout/navigation, not third-party icon delivery.
 
-Independent review, the ordinary PR CI, deployment and physical Companion-client
-acceptance are separate remaining gates. After an authorised app update/rebuild,
+Independent review of runtime revision
+`5db6b870602e8ad9f6f7353e2de3a6c3161877e8` found no actionable issues and
+independently reran all six navigation cases successfully. The ordinary PR CI,
+deployment and physical Companion-client acceptance remain separate gates.
+After an authorised app update/rebuild,
 verify the loaded fork build, home return from cellar and a secondary page on a
 phone/Companion client, existing non-admin access, and unchanged inventory/options.
 An app rebuild/restart is distinct from a Home Assistant Core restart; this frontend
