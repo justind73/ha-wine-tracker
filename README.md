@@ -1,6 +1,6 @@
 # Wine Tracker — Justin's fork
 
-[![Fork build](https://img.shields.io/badge/fork-1.11.0--api.6-blue)](wine-tracker/config.yaml)
+[![Fork build](https://img.shields.io/badge/fork-1.11.0--api.8-blue)](wine-tracker/config.yaml)
 [![Tests](https://github.com/justind73/ha-wine-tracker/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/justind73/ha-wine-tracker/actions/workflows/tests.yml)
 [![MIT licence](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -16,7 +16,7 @@ your actual cellar. You can discuss what to drink, record a purchase or an opene
 bottle, and verify the result without manually re-entering the same information.
 The original application, Git history and MIT copyright notices are retained.
 
-**Original application version: 1.11.0. Custom build: 1.11.0-api.6.**
+**Original application version: 1.11.0. Custom build: 1.11.0-api.8.**
 The build comes from [the HA app configuration](wine-tracker/config.yaml);
 Wine Tracker's About screen shows both versions. See the
 [fork changelog](wine-tracker/CHANGELOG.md) for release details.

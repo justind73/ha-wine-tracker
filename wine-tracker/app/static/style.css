@@ -154,6 +154,19 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
        }
 .mdi { vertical-align: middle; }
 
+/* Compact household heading; app navigation and controls keep their own toolbar. */
+.household-heading { padding: 8px 24px 16px; flex: none; }
+.household-home {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: var(--text); font-size: 14px; text-decoration: none;
+}
+.household-home:hover { text-decoration: underline; }
+.household-heading h1 { font-size: 28px; line-height: 1.2; font-weight: 600; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .household-heading { padding-inline: 16px; }
+  .household-heading h1 { font-size: 24px; }
+}
+
 /* ── Header (shared) ──────────────────────────────────────────────────────── */
 header {
   background: var(--surface);
@@ -2051,7 +2064,18 @@ body.no-scroll { overflow: hidden; }
 }
 
 /* ── Chat Full Page (mobile /chat route) ─────────────────────────────────────── */
-body.chat-page { overflow: hidden; }
+body.chat-page {
+  overflow: hidden; display: flex; flex-direction: column;
+  height: 100dvh; min-height: 0;
+  padding-bottom: calc(56px + env(safe-area-inset-bottom, 20px) + var(--kb-inset));
+  transition: padding-bottom .25s ease;
+}
+body.chat-page > header { flex: 0 0 56px; }
+body.chat-page.embedded { padding-bottom: calc(56px + var(--kb-inset)); }
+body.chat-page .chat-fullpage {
+  position: relative; top: auto; bottom: auto; left: auto; right: auto;
+  flex: 1; min-height: 0; width: 100%;
+}
 body.chat-page .grid { display: none; }
 
 /* --kb-inset: JS-controlled keyboard compensation. The HA Ingress iframe does
@@ -2061,7 +2085,7 @@ body.chat-page .grid { display: none; }
    blur, and we transition the chat panel's bottom offset smoothly. */
 :root { --kb-inset: 0px; }
 
-body.embedded .chat-fullpage { bottom: calc(56px + var(--kb-inset)); }
+/* The flex layout above reserves the existing tab-bar/keyboard space on body. */
 
 .chat-fullpage {
   position: fixed;

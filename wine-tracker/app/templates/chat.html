@@ -13,6 +13,8 @@
 </head>
 <body class="chat-page{% if ingress %} embedded{% endif %}">
 
+{% with page_title='Wine Tracker · ' ~ t.chat_title %}{% include '_household_heading.html' %}{% endwith %}
+
 <header>
   <a class="nav-brand" href="{{ ingress }}/" style="display:flex"><img src="{{ ingress }}/static/logo.png" alt="Wine Tracker" class="nav-logo"></a>
   <nav class="nav-links">
