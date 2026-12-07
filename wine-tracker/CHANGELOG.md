@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.11.0-api.8
+
+- Add a compact page heading and a Number 9 return link on the cellar, Timeline,
+  Statistics and retained chat page. The link navigates the parent Home Assistant
+  window outside ingress; app navigation, inventory and access rules are unchanged.
+- Keep the chat composer below the page heading without overlapping it on phones.
+
 ## 1.11.0-api.7
 
 - Allow authenticated non-administrator Home Assistant users to open Wine Tracker

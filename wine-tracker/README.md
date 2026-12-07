@@ -5,7 +5,7 @@ wine inventory, photographs, notes, drinking windows, statistics and backups
 inside Home Assistant. This [custom fork](https://github.com/justind73/ha-wine-tracker)
 retains the original application and MIT licence.
 
-**Original version: 1.11.0. Fork build: [1.11.0-api.6](config.yaml).**
+**Original version: 1.11.0. Fork build: [1.11.0-api.8](config.yaml).**
 The build version is defined in `config.yaml` and displayed separately in About.
 
 ## What the fork adds
